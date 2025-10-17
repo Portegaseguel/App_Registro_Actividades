@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/registerFragment">
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="cl.unab.evaluacion_modulo5.ui.register.RegisterFragment"
+        android:label="Registrar">
+        <action
+            android:id="@+id/action_register_to_list"
+            app:destination="@id/listFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/listFragment"
+        android:name="cl.unab.evaluacion_modulo5.ui.list.ListFragment"
+        android:label="Listado" />
+</navigation>
